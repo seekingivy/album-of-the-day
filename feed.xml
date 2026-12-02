@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Smile · Brian Wilson</title>
+      <pubDate>Wed, 02 Dec 2026 10:37:46 +0000</pubDate>
+      <guid>album-prompt-2026-12-02</guid>
+      <description>Smile — Brian Wilson (2004)</description>
+    </item>
+    <item>
       <title>Album of the Day — My Beautiful Dark Twisted Fantasy · Kanye West</title>
       <pubDate>Tue, 01 Dec 2026 01:42:15 +0000</pubDate>
       <guid>album-prompt-2026-12-01</guid>
@@ -177,12 +183,6 @@
       <pubDate>Mon, 02 Nov 2026 21:38:25 +0000</pubDate>
       <guid>album-prompt-2026-11-02</guid>
       <description>Songs the Lord Taught Us — The Cramps (1980)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Highly Evolved · The Vines</title>
-      <pubDate>Sun, 01 Nov 2026 17:51:03 +0000</pubDate>
-      <guid>album-prompt-2026-11-01</guid>
-      <description>Highly Evolved — The Vines (2002)</description>
     </item>
   </channel>
 </rss>
