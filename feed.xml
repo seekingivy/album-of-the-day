@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Remain in Light · Talking Heads</title>
+      <pubDate>Fri, 04 Dec 2026 20:38:26 +0000</pubDate>
+      <guid>album-prompt-2026-12-04</guid>
+      <description>Remain in Light — Talking Heads (1980)</description>
+    </item>
+    <item>
       <title>Album of the Day — At Fillmore East · The Allman Brothers Band</title>
       <pubDate>Thu, 03 Dec 2026 14:55:27 +0000</pubDate>
       <guid>album-prompt-2026-12-03</guid>
@@ -177,12 +183,6 @@
       <pubDate>Wed, 04 Nov 2026 19:38:39 +0000</pubDate>
       <guid>album-prompt-2026-11-04</guid>
       <description>Marcus Garvey — Burning Spear (1975)</description>
-    </item>
-    <item>
-      <title>Album of the Day — With The Beatles · The Beatles</title>
-      <pubDate>Tue, 03 Nov 2026 19:23:11 +0000</pubDate>
-      <guid>album-prompt-2026-11-03</guid>
-      <description>With The Beatles — The Beatles (1963)</description>
     </item>
   </channel>
 </rss>
