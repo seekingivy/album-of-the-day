@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Tommy · The Who</title>
+      <pubDate>Sat, 05 Dec 2026 20:15:53 +0000</pubDate>
+      <guid>album-prompt-2026-12-05</guid>
+      <description>Tommy — The Who (1969)</description>
+    </item>
+    <item>
       <title>Album of the Day — Remain in Light · Talking Heads</title>
       <pubDate>Fri, 04 Dec 2026 20:38:26 +0000</pubDate>
       <guid>album-prompt-2026-12-04</guid>
@@ -177,12 +183,6 @@
       <pubDate>Thu, 05 Nov 2026 19:48:16 +0000</pubDate>
       <guid>album-prompt-2026-11-05</guid>
       <description>Kick Out the Jams — MC5 (1969)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Marcus Garvey · Burning Spear</title>
-      <pubDate>Wed, 04 Nov 2026 19:38:39 +0000</pubDate>
-      <guid>album-prompt-2026-11-04</guid>
-      <description>Marcus Garvey — Burning Spear (1975)</description>
     </item>
   </channel>
 </rss>
