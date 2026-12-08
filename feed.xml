@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Crime of the Century · Supertramp</title>
+      <pubDate>Tue, 08 Dec 2026 01:45:30 +0000</pubDate>
+      <guid>album-prompt-2026-12-08</guid>
+      <description>Crime of the Century — Supertramp (1974)</description>
+    </item>
+    <item>
       <title>Album of the Day — Apocalypse Dudes · Turbonegro</title>
       <pubDate>Sun, 06 Dec 2026 20:16:31 +0000</pubDate>
       <guid>album-prompt-2026-12-06</guid>
@@ -177,12 +183,6 @@
       <pubDate>Sat, 07 Nov 2026 17:41:23 +0000</pubDate>
       <guid>album-prompt-2026-11-07</guid>
       <description>Highway to Hell — AC/DC (1979)</description>
-    </item>
-    <item>
-      <title>Album of the Day — No Sleep 'Til Hammersmith · Motorhead</title>
-      <pubDate>Fri, 06 Nov 2026 19:13:31 +0000</pubDate>
-      <guid>album-prompt-2026-11-06</guid>
-      <description>No Sleep 'Til Hammersmith — Motorhead (1981)</description>
     </item>
   </channel>
 </rss>
