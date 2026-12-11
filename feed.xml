@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Talk Talk Talk · The Psychedelic Furs</title>
+      <pubDate>Fri, 11 Dec 2026 05:41:56 +0000</pubDate>
+      <guid>album-prompt-2026-12-11</guid>
+      <description>Talk Talk Talk — The Psychedelic Furs (1981)</description>
+    </item>
+    <item>
       <title>Album of the Day — Double Nickels on the Dime · Minutemen</title>
       <pubDate>Thu, 10 Dec 2026 02:47:31 +0000</pubDate>
       <guid>album-prompt-2026-12-10</guid>
@@ -177,12 +183,6 @@
       <pubDate>Tue, 10 Nov 2026 19:35:15 +0000</pubDate>
       <guid>album-prompt-2026-11-10</guid>
       <description>21 — Adele (2011)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Moondog · Moondog</title>
-      <pubDate>Mon, 09 Nov 2026 22:13:18 +0000</pubDate>
-      <guid>album-prompt-2026-11-09</guid>
-      <description>Moondog — Moondog (1969)</description>
     </item>
   </channel>
 </rss>
