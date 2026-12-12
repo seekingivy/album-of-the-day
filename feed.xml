@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Aja · Steely Dan</title>
+      <pubDate>Sat, 12 Dec 2026 05:41:40 +0000</pubDate>
+      <guid>album-prompt-2026-12-12</guid>
+      <description>Aja — Steely Dan (1977)</description>
+    </item>
+    <item>
       <title>Album of the Day — Talk Talk Talk · The Psychedelic Furs</title>
       <pubDate>Fri, 11 Dec 2026 05:41:56 +0000</pubDate>
       <guid>album-prompt-2026-12-11</guid>
@@ -177,12 +183,6 @@
       <pubDate>Wed, 11 Nov 2026 19:28:29 +0000</pubDate>
       <guid>album-prompt-2026-11-11</guid>
       <description>Cupid &amp; Psyche 85 — Scritti Politti (1985)</description>
-    </item>
-    <item>
-      <title>Album of the Day — 21 · Adele</title>
-      <pubDate>Tue, 10 Nov 2026 19:35:15 +0000</pubDate>
-      <guid>album-prompt-2026-11-10</guid>
-      <description>21 — Adele (2011)</description>
     </item>
   </channel>
 </rss>
