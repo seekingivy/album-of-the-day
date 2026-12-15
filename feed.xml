@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Young Americans · David Bowie</title>
+      <pubDate>Tue, 15 Dec 2026 09:56:33 +0000</pubDate>
+      <guid>album-prompt-2026-12-15</guid>
+      <description>Young Americans — David Bowie (1975)</description>
+    </item>
+    <item>
       <title>Album of the Day — Born in the U.S.A. · Bruce Springsteen</title>
       <pubDate>Mon, 14 Dec 2026 03:38:40 +0000</pubDate>
       <guid>album-prompt-2026-12-14</guid>
@@ -177,12 +183,6 @@
       <pubDate>Sat, 14 Nov 2026 17:52:47 +0000</pubDate>
       <guid>album-prompt-2026-11-14</guid>
       <description>War — U2 (1983)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Lost in the Dream · The War on Drugs</title>
-      <pubDate>Fri, 13 Nov 2026 19:29:44 +0000</pubDate>
-      <guid>album-prompt-2026-11-13</guid>
-      <description>Lost in the Dream — The War on Drugs (2014)</description>
     </item>
   </channel>
 </rss>
