@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Lady in Satin · Billie Holiday &amp; Ray Ellis and His Orchestra</title>
+      <pubDate>Sat, 19 Dec 2026 16:52:20 +0000</pubDate>
+      <guid>album-prompt-2026-12-19</guid>
+      <description>Lady in Satin — Billie Holiday &amp; Ray Ellis and His Orchestra (1958)</description>
+    </item>
+    <item>
       <title>Album of the Day — The Rising · Bruce Springsteen</title>
       <pubDate>Fri, 18 Dec 2026 17:36:52 +0000</pubDate>
       <guid>album-prompt-2026-12-18</guid>
@@ -177,12 +183,6 @@
       <pubDate>Thu, 19 Nov 2026 20:23:49 +0000</pubDate>
       <guid>album-prompt-2026-11-19</guid>
       <description>Hot Buttered Soul — Isaac Hayes (1969)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Colour by Numbers · Culture Club</title>
-      <pubDate>Wed, 18 Nov 2026 20:19:15 +0000</pubDate>
-      <guid>album-prompt-2026-11-18</guid>
-      <description>Colour by Numbers — Culture Club (1983)</description>
     </item>
   </channel>
 </rss>
