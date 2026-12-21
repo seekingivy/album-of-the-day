@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Fleet Foxes · Fleet Foxes</title>
+      <pubDate>Mon, 21 Dec 2026 20:58:35 +0000</pubDate>
+      <guid>album-prompt-2026-12-21</guid>
+      <description>Fleet Foxes — Fleet Foxes (2008)</description>
+    </item>
+    <item>
       <title>Album of the Day — Brilliant Corners · Thelonious Monk</title>
       <pubDate>Sun, 20 Dec 2026 17:07:17 +0000</pubDate>
       <guid>album-prompt-2026-12-20</guid>
@@ -177,12 +183,6 @@
       <pubDate>Sat, 21 Nov 2026 19:00:18 +0000</pubDate>
       <guid>album-prompt-2026-11-21</guid>
       <description>Bookends — Simon &amp; Garfunkel (1968)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Younger Than Yesterday · The Byrds</title>
-      <pubDate>Fri, 20 Nov 2026 19:54:40 +0000</pubDate>
-      <guid>album-prompt-2026-11-20</guid>
-      <description>Younger Than Yesterday — The Byrds (1967)</description>
     </item>
   </channel>
 </rss>
