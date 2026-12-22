@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Pieces of the Sky · Emmylou Harris</title>
+      <pubDate>Tue, 22 Dec 2026 19:03:58 +0000</pubDate>
+      <guid>album-prompt-2026-12-22</guid>
+      <description>Pieces of the Sky — Emmylou Harris (1975)</description>
+    </item>
+    <item>
       <title>Album of the Day — Fleet Foxes · Fleet Foxes</title>
       <pubDate>Mon, 21 Dec 2026 20:58:35 +0000</pubDate>
       <guid>album-prompt-2026-12-21</guid>
@@ -177,12 +183,6 @@
       <pubDate>Sun, 22 Nov 2026 19:24:11 +0000</pubDate>
       <guid>album-prompt-2026-11-22</guid>
       <description>You've Come a Long Way, Baby — Fatboy Slim (1998)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Bookends · Simon &amp; Garfunkel</title>
-      <pubDate>Sat, 21 Nov 2026 19:00:18 +0000</pubDate>
-      <guid>album-prompt-2026-11-21</guid>
-      <description>Bookends — Simon &amp; Garfunkel (1968)</description>
     </item>
   </channel>
 </rss>
