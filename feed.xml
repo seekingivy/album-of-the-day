@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — 2112 · Rush</title>
+      <pubDate>Wed, 23 Dec 2026 18:54:17 +0000</pubDate>
+      <guid>album-prompt-2026-12-23</guid>
+      <description>2112 — Rush (1976)</description>
+    </item>
+    <item>
       <title>Album of the Day — Pieces of the Sky · Emmylou Harris</title>
       <pubDate>Tue, 22 Dec 2026 19:03:58 +0000</pubDate>
       <guid>album-prompt-2026-12-22</guid>
@@ -177,12 +183,6 @@
       <pubDate>Mon, 23 Nov 2026 23:43:48 +0000</pubDate>
       <guid>album-prompt-2026-11-23</guid>
       <description>The Renaissance — Q-Tip (2008)</description>
-    </item>
-    <item>
-      <title>Album of the Day — You've Come a Long Way, Baby · Fatboy Slim</title>
-      <pubDate>Sun, 22 Nov 2026 19:24:11 +0000</pubDate>
-      <guid>album-prompt-2026-11-22</guid>
-      <description>You've Come a Long Way, Baby — Fatboy Slim (1998)</description>
     </item>
   </channel>
 </rss>
