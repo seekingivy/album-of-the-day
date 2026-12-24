@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — White Blood Cells · The White Stripes</title>
+      <pubDate>Thu, 24 Dec 2026 18:35:56 +0000</pubDate>
+      <guid>album-prompt-2026-12-24</guid>
+      <description>White Blood Cells — The White Stripes (2001)</description>
+    </item>
+    <item>
       <title>Album of the Day — 2112 · Rush</title>
       <pubDate>Wed, 23 Dec 2026 18:54:17 +0000</pubDate>
       <guid>album-prompt-2026-12-23</guid>
@@ -177,12 +183,6 @@
       <pubDate>Tue, 24 Nov 2026 22:15:15 +0000</pubDate>
       <guid>album-prompt-2026-11-24</guid>
       <description>Back to Mystery City — Hanoi Rocks (1983)</description>
-    </item>
-    <item>
-      <title>Album of the Day — The Renaissance · Q-Tip</title>
-      <pubDate>Mon, 23 Nov 2026 23:43:48 +0000</pubDate>
-      <guid>album-prompt-2026-11-23</guid>
-      <description>The Renaissance — Q-Tip (2008)</description>
     </item>
   </channel>
 </rss>
