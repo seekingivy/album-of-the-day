@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Picture Book · Simply Red</title>
+      <pubDate>Tue, 29 Dec 2026 19:49:30 +0000</pubDate>
+      <guid>album-prompt-2026-12-29</guid>
+      <description>Picture Book — Simply Red (1985)</description>
+    </item>
+    <item>
       <title>Album of the Day — "Heroes" · David Bowie</title>
       <pubDate>Mon, 28 Dec 2026 22:15:46 +0000</pubDate>
       <guid>album-prompt-2026-12-28</guid>
@@ -177,12 +183,6 @@
       <pubDate>Sun, 29 Nov 2026 20:18:58 +0000</pubDate>
       <guid>album-prompt-2026-11-29</guid>
       <description>I'm Your Man — Leonard Cohen (1988)</description>
-    </item>
-    <item>
-      <title>Album of the Day — You're Living All Over Me · Dinosaur</title>
-      <pubDate>Sat, 28 Nov 2026 19:51:49 +0000</pubDate>
-      <guid>album-prompt-2026-11-28</guid>
-      <description>You're Living All Over Me — Dinosaur (1987)</description>
     </item>
   </channel>
 </rss>
