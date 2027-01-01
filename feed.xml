@@ -5,6 +5,12 @@
     <link>https://YOUR-USERNAME.github.io/daily-album-prompt/</link>
     <description>A daily prompt for intentional listening.</description>
     <item>
+      <title>Album of the Day — Low-Life · New Order</title>
+      <pubDate>Fri, 01 Jan 2027 19:41:56 +0000</pubDate>
+      <guid>album-prompt-2027-01-01</guid>
+      <description>Low-Life — New Order (1985)</description>
+    </item>
+    <item>
       <title>Album of the Day — Stories From the City, Stories From the Sea · PJ Harvey</title>
       <pubDate>Thu, 31 Dec 2026 19:43:31 +0000</pubDate>
       <guid>album-prompt-2026-12-31</guid>
@@ -177,12 +183,6 @@
       <pubDate>Thu, 03 Dec 2026 14:55:27 +0000</pubDate>
       <guid>album-prompt-2026-12-03</guid>
       <description>At Fillmore East — The Allman Brothers Band (1971)</description>
-    </item>
-    <item>
-      <title>Album of the Day — Smile · Brian Wilson</title>
-      <pubDate>Wed, 02 Dec 2026 10:37:46 +0000</pubDate>
-      <guid>album-prompt-2026-12-02</guid>
-      <description>Smile — Brian Wilson (2004)</description>
     </item>
   </channel>
 </rss>
